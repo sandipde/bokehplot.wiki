@@ -1,4 +1,5 @@
 Welcome to the bokehplot wiki!
+
 Use the program as 
 python plot.py <file_to_plot> -u 1:2  to plot 1st column vs 2nd column
 
